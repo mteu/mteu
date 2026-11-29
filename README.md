@@ -19,10 +19,10 @@ collaboration and strive for measurable code quality.
 #### 👷 Recent Contributions
 
 
+- [`mteu/sbom-parser`](https://github.com/mteu/sbom-parser) (today)
 - [`mteu/typo3-monitoring`](https://github.com/mteu/typo3-monitoring) (today)
 - [`mteu/typo3-throwback`](https://github.com/mteu/typo3-throwback) (5 days ago)
 - [`mteu/typo3-typed-extconf`](https://github.com/mteu/typo3-typed-extconf) (6 days ago)
-- [`mteu/sbom-parser`](https://github.com/mteu/sbom-parser) (1 week ago)
 - [`mteu/renovate-configuration`](https://github.com/mteu/renovate-configuration) (3 weeks ago)
 - [`mteu/advisory-assessor`](https://github.com/mteu/advisory-assessor) (1 month ago)
 - [`mteu/advisory-matcher`](https://github.com/mteu/advisory-matcher) (1 month ago)
