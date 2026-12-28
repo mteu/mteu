@@ -19,9 +19,9 @@ collaboration and strive for measurable code quality.
 #### 👷 Recent Contributions
 
 
-- [`mteu/typo3-monitoring-solr`](https://github.com/mteu/typo3-monitoring-solr) (2 days ago)
+- [`mteu/typo3-monitoring-solr`](https://github.com/mteu/typo3-monitoring-solr) (3 days ago)
 - [`mteu/typo3-monitoring`](https://github.com/mteu/typo3-monitoring) (1 week ago)
-- [`mteu/typo3-throwback`](https://github.com/mteu/typo3-throwback) (1 week ago)
+- [`mteu/typo3-throwback`](https://github.com/mteu/typo3-throwback) (2 weeks ago)
 - [`mteu/advisory-matcher`](https://github.com/mteu/advisory-matcher) (2 weeks ago)
 - [`mteu/advisory-assessor`](https://github.com/mteu/advisory-assessor) (2 weeks ago)
 - [`mteu/sbom-parser`](https://github.com/mteu/sbom-parser) (2 weeks ago)
