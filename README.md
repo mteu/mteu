@@ -19,12 +19,12 @@ collaboration and strive for measurable code quality.
 #### 👷 Recent Contributions
 
 
-- [`mteu/typo3-monitoring-solr`](https://github.com/mteu/typo3-monitoring-solr) (1 day ago)
+- [`mteu/typo3-monitoring-solr`](https://github.com/mteu/typo3-monitoring-solr) (2 days ago)
 - [`mteu/typo3-monitoring`](https://github.com/mteu/typo3-monitoring) (2 weeks ago)
 - [`mteu/typo3-throwback`](https://github.com/mteu/typo3-throwback) (2 weeks ago)
-- [`mteu/sbom-parser`](https://github.com/mteu/sbom-parser) (2 weeks ago)
-- [`mteu/advisory-matcher`](https://github.com/mteu/advisory-matcher) (2 weeks ago)
-- [`mteu/advisory-assessor`](https://github.com/mteu/advisory-assessor) (2 weeks ago)
+- [`mteu/sbom-parser`](https://github.com/mteu/sbom-parser) (3 weeks ago)
+- [`mteu/advisory-matcher`](https://github.com/mteu/advisory-matcher) (3 weeks ago)
+- [`mteu/advisory-assessor`](https://github.com/mteu/advisory-assessor) (3 weeks ago)
 - [`FriendsOfPHP/security-advisories`](https://github.com/FriendsOfPHP/security-advisories) (4 weeks ago)
 
 #### 📫 Get in touch!
